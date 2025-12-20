@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#parent{
+    height: 110vh;
+    background-repeat: no-repeat;
+    background-position: top center;
+    position: relative;
+    padding-bottom: 100px;
+}
+
+.overlay{
+    background-image: url('netflixbackground.jpg');
+    opacity: 0.9;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 115vh;
+    position: absolute;
+    top: 170;
+    right: 0;
+    /* bottom: 0; */
+    left: 0;
+    background-color:blueviolet;
+}
+
+.header{
+    padding: 25px 0 0 180px;
+    position: relative;
+}
+
+.header img{
+    width: 150px;
+}
+
+.Login-container{
+    position: relative;
+    border-color: black rgba(0, 0, 0, 0.752);
+    width: 480px;
+    margin: auto;
+    padding: 60px 60px 100px 60px;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.534);
+    height: 650px;
+}
+
+.Login-container h1{
+    color: white;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.Login-container #inputfield{
+    width: 100%;
+    padding: 16px;
+    background-color: rgba(17, 16, 16, 0.387);
+    /* background-color: #5252528e; */
+    border-radius: 4px;
+    border: 1px solid #ffffff97;
+    margin: 10px 0;
+    color: #fff;
+    font-size: 16px;
+}
+.Login-container #inputfield::placeholder{
+    color: #fff;
+}
+.Signin-button{
+    margin-top: 10px;
+}
+
+.Signin-button input{
+    background-color: #de0015;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight:600;
+    padding: 10px;
+    width: 100%;
+    border-radius: 4px;
+}
+
+.Login-container p{
+    color: #ffffffb3;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.Code-button{
+    text-align: center;
+}
+
+.Code-button button{
+    width: 100%;
+    background-color: rgb(14, 13, 13);
+    color: #fff;
+    border: none;
+    padding: 14px 0;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.link{
+    text-align: center;
+    margin: 15px 0;
+}
+
+.link a{
+    color: #fff;
+}
+
+.checkbox label{
+    color: #fff;
+    margin-left: 10px;
+}
+
+.checkbox input{
+    background-color: rgba(59, 59, 59, 0.387);
+}
+
+.signup{
+    margin-top: 20px;
+}
+.signup a{
+    color: blue;
+}
+
+.signup span{
+    color: #ffffffb3;
+}
+
+.signup a:hover{
+    color: #fff;
+    text-decoration: none;
+    color: red;
+}
+
+
+.captcha{
+    color: #ffffff80;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.learnmore{
+    margin-top: 15px;
+}
+
+.learnmore a{
+    color: #448Ef4;
+    font-size: 13px;
+    text-decoration: none;
+}
